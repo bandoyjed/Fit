@@ -1,0 +1,85 @@
+import { Workout } from "@/types/workout";
+
+export const WORKOUTS: Workout[] = [
+  {
+    id: "push-day",
+    name: "Push Day",
+    description: "Chest, shoulders, and triceps workout",
+    duration: 60,
+    difficulty: "intermediate",
+    exercises: [
+      { exerciseId: "bench-press", sets: 4, reps: 8, restSeconds: 120 },
+      { exerciseId: "overhead-press", sets: 3, reps: 10, restSeconds: 90 },
+      { exerciseId: "chest-fly", sets: 3, reps: 12, restSeconds: 60 },
+      { exerciseId: "shoulder-raise", sets: 3, reps: 12, restSeconds: 60 },
+      { exerciseId: "tricep-dip", sets: 3, reps: 10, restSeconds: 60 },
+    ],
+  },
+  {
+    id: "pull-day",
+    name: "Pull Day",
+    description: "Back and biceps workout",
+    duration: 60,
+    difficulty: "intermediate",
+    exercises: [
+      { exerciseId: "deadlift", sets: 4, reps: 6, restSeconds: 180 },
+      { exerciseId: "pull-up", sets: 3, reps: 8, restSeconds: 120 },
+      { exerciseId: "dumbbell-row", sets: 3, reps: 10, restSeconds: 90 },
+      { exerciseId: "lat-pulldown", sets: 3, reps: 12, restSeconds: 60 },
+      { exerciseId: "bicep-curl", sets: 3, reps: 12, restSeconds: 60 },
+    ],
+  },
+  {
+    id: "leg-day",
+    name: "Leg Day",
+    description: "Complete lower body workout",
+    duration: 60,
+    difficulty: "advanced",
+    exercises: [
+      { exerciseId: "squat", sets: 4, reps: 8, restSeconds: 180 },
+      { exerciseId: "leg-press", sets: 4, reps: 10, restSeconds: 120 },
+      { exerciseId: "lunges", sets: 3, reps: 12, restSeconds: 90 },
+      { exerciseId: "deadlift", sets: 3, reps: 8, restSeconds: 180 },
+    ],
+  },
+  {
+    id: "full-body",
+    name: "Full Body",
+    description: "Complete workout targeting all major muscle groups",
+    duration: 75,
+    difficulty: "intermediate",
+    exercises: [
+      { exerciseId: "squat", sets: 3, reps: 10, restSeconds: 120 },
+      { exerciseId: "bench-press", sets: 3, reps: 10, restSeconds: 120 },
+      { exerciseId: "dumbbell-row", sets: 3, reps: 10, restSeconds: 90 },
+      { exerciseId: "overhead-press", sets: 3, reps: 10, restSeconds: 90 },
+      { exerciseId: "plank", sets: 3, reps: 30, restSeconds: 60 },
+    ],
+  },
+  {
+    id: "upper-body",
+    name: "Upper Body",
+    description: "Focus on chest, back, shoulders, and arms",
+    duration: 60,
+    difficulty: "beginner",
+    exercises: [
+      { exerciseId: "bench-press", sets: 3, reps: 10, restSeconds: 90 },
+      { exerciseId: "lat-pulldown", sets: 3, reps: 10, restSeconds: 90 },
+      { exerciseId: "shoulder-raise", sets: 3, reps: 12, restSeconds: 60 },
+      { exerciseId: "bicep-curl", sets: 3, reps: 12, restSeconds: 60 },
+      { exerciseId: "tricep-dip", sets: 3, reps: 10, restSeconds: 60 },
+    ],
+  },
+  {
+    id: "core-blast",
+    name: "Core Blast",
+    description: "Intense core and abs workout",
+    duration: 30,
+    difficulty: "beginner",
+    exercises: [
+      { exerciseId: "plank", sets: 3, reps: 45, restSeconds: 45 },
+      { exerciseId: "russian-twist", sets: 3, reps: 20, restSeconds: 45 },
+      { exerciseId: "plank", sets: 3, reps: 30, restSeconds: 30 },
+    ],
+  },
+];
